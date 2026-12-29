@@ -666,6 +666,7 @@ const loadPendingTrips = async () => {
                     </p>
                     <p className="pb-1 text-sm font-semibold text-mute">
                       {Number(trip.distance_km).toFixed(2)} km trip
+                      {trip.ride_type === 'shared' ? `, sharing (${trip.seats} seat/s)` : ', special'}
                     </p>
                   </div>
 

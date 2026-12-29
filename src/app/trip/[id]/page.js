@@ -1,5 +1,7 @@
 'use client'
 
+import SharedRiders from '@/components/SharedRiders'
+
 import { useEffect, useState, useRef } from 'react'
 import { useParams, useRouter } from 'next/navigation'
 import dynamic from 'next/dynamic'
@@ -340,6 +342,8 @@ export default function DriverTripPage() {
         className="relative shrink-0 rounded-t-[28px] bg-white px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-5 shadow-[0_-8px_24px_rgba(23,33,43,0.12)]"
         style={{ zIndex: 1100, marginTop: showMap ? '-1.5rem' : 0 }}
       >
+        <SharedRiders trip={trip} driverLocation={driverLocation} />
+
         {showPassengerCard && (
           <div className="flex items-center gap-3">
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-mist text-lg font-bold text-ink">
